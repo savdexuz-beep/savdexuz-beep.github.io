@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://savdexuz-beep.github.io/tg-bozor/sitemap.xml
